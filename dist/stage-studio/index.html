@@ -11,7 +11,7 @@
   <link rel="icon" type="image/png" href="/stage-studio/favicon.png">
   <link rel="apple-touch-icon" href="/stage-studio/favicon.png">
   <link rel="manifest" href="/stage-studio/manifest.webmanifest">
-  <script type="module" crossorigin src="/stage-studio/assets/index-CAn-pGT2.js"></script>
+  <script type="module" crossorigin src="/stage-studio/assets/index-B6wBG-uo.js"></script>
   <link rel="stylesheet" crossorigin href="/stage-studio/assets/index-BfOSPVlW.css">
 </head>
 <body>
@@ -470,6 +470,17 @@
           </label>
           <small class="field-note" data-i18n="La altura se ajusta al módulo LED de 0,5 m más cercano.">La altura se ajusta al módulo LED de 0,5 m más cercano.</small>
           <small id="led-fit-note" class="field-note" hidden></small>
+          <div class="led-size led-totem-controls">
+            <label class="scrim-control"><input id="led-totems" type="checkbox"><span data-i18n="Totems LED junto a la pantalla central">Totems LED junto a la pantalla central</span></label>
+            <div class="led-size-fields">
+              <label><span data-i18n="Totems por lado">Totems por lado</span><input id="led-totems-per-side" type="number" min="1" max="3" step="1"></label>
+              <label><span data-i18n="Ancho del totem">Ancho del totem</span> <span class="length-unit">(m)</span><input id="led-totem-width" type="number" min="0.5" max="4" step="0.5" inputmode="decimal"></label>
+              <label><span data-i18n="Alto del totem">Alto del totem</span> <span class="length-unit">(m)</span><input id="led-totem-height" type="number" min="0.5" max="12" step="0.5" inputmode="decimal"></label>
+              <label><span data-i18n="Distancia desde la pantalla">Distancia desde la pantalla</span> <span class="length-unit">(m)</span><input id="led-totem-gap" type="number" min="0" step="0.1" inputmode="decimal"></label>
+              <label><span data-i18n="Quota da terra del totem">Quota da terra del totem</span> <span class="length-unit">(m)</span><input id="led-totem-bottom" type="number" min="0" step="0.1" inputmode="decimal"></label>
+            </div>
+            <small id="led-totem-fit-note" class="field-note" hidden aria-live="polite"></small>
+          </div>
           <div class="screen-video-controls">
             <label class="btn full" for="screen-video-file"><span data-i18n="Cargar vídeo para las pantallas activas">Cargar vídeo para las pantallas activas</span></label>
             <input id="screen-video-file" type="file" accept="video/mp4,video/quicktime,video/webm,video/x-m4v" hidden>
