@@ -11,7 +11,7 @@
   <link rel="icon" type="image/png" href="/stage-studio/favicon.png">
   <link rel="apple-touch-icon" href="/stage-studio/favicon.png">
   <link rel="manifest" href="/stage-studio/manifest.webmanifest">
-  <script type="module" crossorigin src="/stage-studio/assets/index-DX_PxqG1.js"></script>
+  <script type="module" crossorigin src="/stage-studio/assets/index-DBt7X-kD.js"></script>
   <link rel="stylesheet" crossorigin href="/stage-studio/assets/index-BfOSPVlW.css">
 </head>
 <body>
@@ -461,6 +461,13 @@
             <label>Ancho (m)<input id="led-width" type="number" min="0" max="20" step="0.5" inputmode="decimal"></label>
             <label>Alto (m)<input id="led-height" type="number" min="0" max="12" step="0.5" inputmode="decimal"></label>
           </div>
+          <label class="step-field led-bottom-field"><span data-i18n="Altezza dello schermo (da terra)">Altezza dello schermo (da terra)</span> <span class="length-unit">(m)</span>
+            <span class="number-stepper">
+              <button type="button" data-screen-bottom-step="-1" data-i18n-aria-label="Riduci altezza dello schermo">−</button>
+              <input id="led-bottom" type="number" min="0" max="20.5" step="0.1" inputmode="decimal" aria-label="Altezza dello schermo da terra" data-i18n-aria-label="Altezza dello schermo da terra">
+              <button type="button" data-screen-bottom-step="1" data-i18n-aria-label="Aumenta altezza dello schermo">＋</button>
+            </span>
+          </label>
           <small class="field-note" data-i18n="La altura se ajusta al módulo LED de 0,5 m más cercano.">La altura se ajusta al módulo LED de 0,5 m más cercano.</small>
           <small id="led-fit-note" class="field-note" hidden></small>
           <div class="screen-video-controls">
