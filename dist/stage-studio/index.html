@@ -11,8 +11,8 @@
   <link rel="icon" type="image/png" href="/stage-studio/favicon.png">
   <link rel="apple-touch-icon" href="/stage-studio/favicon.png">
   <link rel="manifest" href="/stage-studio/manifest.webmanifest">
-  <script type="module" crossorigin src="/stage-studio/assets/index-l4yML_sN.js"></script>
-  <link rel="stylesheet" crossorigin href="/stage-studio/assets/index-BfOSPVlW.css">
+  <script type="module" crossorigin src="/stage-studio/assets/index-BFsjsui8.js"></script>
+  <link rel="stylesheet" crossorigin href="/stage-studio/assets/index-DK2Fm1W4.css">
 </head>
 <body>
   <div id="boot-splash" role="status" aria-label="PSM Stage Studio"><i aria-hidden="true"></i><span>PSM STAGE STUDIO</span></div>
@@ -500,6 +500,20 @@
         <p class="hint wizard-intro">Resumen de lo que has elegido. Toca un paso para cambiarlo.</p>
         <button id="open-alternative-proposals" class="btn primary full" type="button" data-i18n="Comparar versiones">Comparar versiones</button>
         <div id="wizard-review" class="wizard-review"></div>
+        <details id="power-distribution" class="power-distribution">
+          <summary data-i18n="Distribución eléctrica">Distribución eléctrica</summary>
+          <div class="power-settings">
+            <label><span data-i18n="Tensión (V)">Tensión (V)</span>
+              <input type="number" step="any" inputmode="decimal" required data-power-setting="voltage" aria-describedby="power-error">
+            </label>
+            <label><span data-i18n="Corriente del circuito (A)">Corriente del circuito (A)</span>
+              <input type="number" step="any" inputmode="decimal" required data-power-setting="circuitAmps" aria-describedby="power-error">
+            </label>
+          </div>
+          <p id="power-error" class="power-error" aria-live="polite"></p>
+          <button type="button" class="btn power-csv" data-i18n="CSV de distribución eléctrica">CSV de distribución eléctrica</button>
+          <div class="power-results"></div>
+        </details>
         <button id="open-dmx-patch-review" class="btn ghost full" type="button" data-i18n="Abrir plot de iluminación">Abrir plot de iluminación</button>
         <p class="wizard-equipment"><span id="equipment-count"></span></p>
         <div class="section-title"><h3>Tu empresa en la propuesta</h3><span>OPCIONAL</span></div>

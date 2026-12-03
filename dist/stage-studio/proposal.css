@@ -29,6 +29,7 @@
     th { text-align: left; background: #edf2f3; color: #536874; font-size: 10px; }
     td, th { padding: 9px 10px; border-bottom: 1px solid #dce3e7; }
     td:last-child, th:last-child { text-align: right; white-space: nowrap; }
+    .power-circuit-table tbody th { white-space: pre-line; overflow-wrap: anywhere; }
     tr { break-inside: avoid; }
     thead { display: table-header-group; }
     .total { font-size: 25px; text-align: right; font-weight: bold; }
