@@ -11,8 +11,8 @@
   <link rel="icon" type="image/png" href="/stage-studio/favicon.png">
   <link rel="apple-touch-icon" href="/stage-studio/favicon.png">
   <link rel="manifest" href="/stage-studio/manifest.webmanifest">
-  <script type="module" crossorigin src="/stage-studio/assets/index-BFsjsui8.js"></script>
-  <link rel="stylesheet" crossorigin href="/stage-studio/assets/index-DK2Fm1W4.css">
+  <script type="module" crossorigin src="/stage-studio/assets/index-B7c5qxHW.js"></script>
+  <link rel="stylesheet" crossorigin href="/stage-studio/assets/index-C3q3hW7h.css">
 </head>
 <body>
   <div id="boot-splash" role="status" aria-label="PSM Stage Studio"><i aria-hidden="true"></i><span>PSM STAGE STUDIO</span></div>
@@ -1010,6 +1010,22 @@
     <div id="sound-array-controls" class="sound-array-controls"></div>
     <div id="sound-sub-controls" class="sound-array-controls"></div>
     <div id="sound-prediction-content" class="sound-prediction-content"></div>
+    <div id="sound-planning" class="sound-planning">
+      <section aria-labelledby="sound-uniformity-title">
+        <h3 id="sound-uniformity-title" data-i18n="Uniformidad de cobertura">Uniformidad de cobertura</h3>
+        <div id="sound-uniformity-results" aria-live="polite"></div>
+      </section>
+      <section aria-labelledby="sound-delay-title">
+        <h3 id="sound-delay-title" data-i18n="Retardo de torres de delay">Retardo de torres de delay</h3>
+        <label for="sound-delay-temperature" data-i18n="Temperatura (°C)">Temperatura (°C)</label>
+        <input id="sound-delay-temperature" type="number" min="-20" max="50" step="any" required
+          aria-describedby="sound-delay-temperature-error">
+        <p id="sound-delay-temperature-error" role="status"></p>
+        <div id="sound-delay-results" aria-live="polite"></div>
+      </section>
+      <button id="sound-planning-csv" class="btn ghost" type="button" data-i18n="CSV de uniformidad y delay">CSV de uniformidad y delay</button>
+      <p data-i18n="Estimación de planificación. No es una medición ni una predicción validada. Verificar con mediciones in situ.">Estimación de planificación. No es una medición ni una predicción validada. Verificar con mediciones in situ.</p>
+    </div>
     <p class="hint" data-i18n="Estimación SPL por fuente puntual: caída aproximada de 6 dB al duplicar distancia; suma de potencia incoherente. Directividad y cifras publicadas simplificadas. No simula reflexiones, subwoofer, delay ni balloon data del fabricante.">Estimación SPL por fuente puntual: caída aproximada de 6 dB al duplicar distancia; suma de potencia incoherente. Directividad y cifras publicadas simplificadas. No simula reflexiones, subwoofer, delay ni balloon data del fabricante.</p>
   </dialog>
   <div id="toast" role="status" aria-live="polite"></div>
